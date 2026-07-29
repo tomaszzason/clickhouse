@@ -1,0 +1,8 @@
+spring:
+  r2dbc:
+    url: r2dbc:clickhouse:http://localhost:8123/default
+    username: default
+    password: default
+
+server:
+  port: 8080
